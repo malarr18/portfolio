@@ -12,3 +12,4 @@ A responsive personal portfolio website showcasing my skills, projects, and lear
 - HTML5
 - CSS3
 - JavaScript
+
